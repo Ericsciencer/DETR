@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>DETR mini 可视化</title>
+  <style>
+    body { font-family: "Noto Sans CJK SC", sans-serif; margin: 24px; background: #f6f6f6; color: #222; }
+    h1 { font-size: 22px; }
+    p { max-width: 900px; line-height: 1.5; }
+    .grid { display: grid; grid-template-columns: 1fr; gap: 20px; }
+    figure { margin: 0; background: white; padding: 12px; }
+    img { width: 100%; height: auto; display: block; }
+    figcaption { margin-top: 8px; color: #444; }
+  </style>
+</head>
+<body>
+  <h1>DETR mini 复现可视化</h1>
+  <p>左侧绿框是标注，右侧红框是官方 DETR-R50 预测（score ≥ 0.7）。指标来自 200 张 mini val，不能直接和论文 COCO val5k 的 42.0 AP 对比。</p>
+  <div class="grid">
+    <figure><img src="gallery_gt_pred.jpg" alt="检测对比总览：每张图左侧为标注，右侧为预测"><figcaption>检测对比总览：每张图左侧为标注，右侧为预测</figcaption></figure><figure><img src="detections/000000006894_gt_pred.jpg" alt="000000006894.jpg：左 GT，右 DETR 预测"><figcaption>000000006894.jpg：左 GT，右 DETR 预测</figcaption></figure><figure><img src="detections/000000241326_gt_pred.jpg" alt="000000241326.jpg：左 GT，右 DETR 预测"><figcaption>000000241326.jpg：左 GT，右 DETR 预测</figcaption></figure><figure><img src="detections/000000434479_gt_pred.jpg" alt="000000434479.jpg：左 GT，右 DETR 预测"><figcaption>000000434479.jpg：左 GT，右 DETR 预测</figcaption></figure><figure><img src="detections/000000143931_gt_pred.jpg" alt="000000143931.jpg：左 GT，右 DETR 预测"><figcaption>000000143931.jpg：左 GT，右 DETR 预测</figcaption></figure><figure><img src="detections/000000497867_gt_pred.jpg" alt="000000497867.jpg：左 GT，右 DETR 预测"><figcaption>000000497867.jpg：左 GT，右 DETR 预测</figcaption></figure><figure><img src="detections/000000451879_gt_pred.jpg" alt="000000451879.jpg：左 GT，右 DETR 预测"><figcaption>000000451879.jpg：左 GT，右 DETR 预测</figcaption></figure><figure><img src="detections/000000108026_gt_pred.jpg" alt="000000108026.jpg：左 GT，右 DETR 预测"><figcaption>000000108026.jpg：左 GT，右 DETR 预测</figcaption></figure><figure><img src="detections/000000409424_gt_pred.jpg" alt="000000409424.jpg：左 GT，右 DETR 预测"><figcaption>000000409424.jpg：左 GT，右 DETR 预测</figcaption></figure><figure><img src="detections/000000286708_gt_pred.jpg" alt="000000286708.jpg：左 GT，右 DETR 预测"><figcaption>000000286708.jpg：左 GT，右 DETR 预测</figcaption></figure><figure><img src="detections/000000431896_gt_pred.jpg" alt="000000431896.jpg：左 GT，右 DETR 预测"><figcaption>000000431896.jpg：左 GT，右 DETR 预测</figcaption></figure><figure><img src="detections/000000434459_gt_pred.jpg" alt="000000434459.jpg：左 GT，右 DETR 预测"><figcaption>000000434459.jpg：左 GT，右 DETR 预测</figcaption></figure><figure><img src="attention/000000006894_attn.jpg" alt="000000006894.jpg：decoder 最后一层交叉注意力"><figcaption>000000006894.jpg：decoder 最后一层交叉注意力</figcaption></figure><figure><img src="attention/000000241326_attn.jpg" alt="000000241326.jpg：decoder 最后一层交叉注意力"><figcaption>000000241326.jpg：decoder 最后一层交叉注意力</figcaption></figure><figure><img src="attention/000000143931_attn.jpg" alt="000000143931.jpg：decoder 最后一层交叉注意力"><figcaption>000000143931.jpg：decoder 最后一层交叉注意力</figcaption></figure><figure><img src="metrics_ap_ar.png" alt="mini val 上的 AP / AR"><figcaption>mini val 上的 AP / AR</figcaption></figure><figure><img src="pr_curve.png" alt="Precision-Recall 曲线"><figcaption>Precision-Recall 曲线</figcaption></figure><figure><img src="official_vs_smoke.png" alt="官方权重与 1 epoch 冒烟训练对比"><figcaption>官方权重与 1 epoch 冒烟训练对比</figcaption></figure>
+  </div>
+</body>
+</html>

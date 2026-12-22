@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Local editor / agent files
+.claude/
+.cursor/
+.vscode/
+.DS_Store
+
+# Model weights and training artifacts
+*.pth
+*.pkl
+weights/*
+!weights/.gitkeep
+
+# Keep figures and logs, drop bulky eval dumps
+outputs/**/*.pth
+outputs/**/eval/
+
+# Nested official clone metadata
+detr/.git/
